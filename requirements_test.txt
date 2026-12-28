@@ -1,2 +1,3 @@
 jlt-bus-schedule==1.1.0
 pytest-homeassistant-custom-component
+habluetooth==7.1.2
